@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Hintergrundfarbe des Notizblocks -->
+    <solid android:color="@color/whit_yellow" />
+
+    <!-- Rahmen des Notizblocks -->
+    <stroke
+        android:width="1.5dp"
+        android:color="#000000" />
+
+    <!-- Optional: Abgerundete Ecken -->
+    <corners android:radius="20dp" />
+</shape>

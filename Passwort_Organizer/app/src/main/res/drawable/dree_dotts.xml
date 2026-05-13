@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Erster Punkt -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,8A4,4 0 1,1 24,16A4,4 0 1,1 24,8Z" />
+
+    <!-- Zweiter Punkt -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,20A4,4 0 1,1 24,28A4,4 0 1,1 24,20Z" />
+
+    <!-- Dritter Punkt -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,32A4,4 0 1,1 24,40A4,4 0 1,1 24,32Z" />
+</vector>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_gray">#D6D6D6</color>
+    <color name="gray">#AAAAAA</color>
+    <color name="dark_gray">#919191</color>
+    <color name="dark_dark_gray">#757575</color>
+    <color name="dark_dark_dark_gray">#232323</color>
+    <color name="black">#FF000000</color>
+    <color name="light_red">#BFFF3030</color>
+    <color name="light_dark_orange">#BFFF5234</color>
+    <color name="light_orange">#BFFF6B30</color>
+    <color name="light_dark_yello">#BFFF9130</color>
+    <color name="light_yello">#BFFFC430</color>
+    <color name="light_light_yello">#BFF8FF30</color>
+    <color name="light_dark_green">#BF86FF30</color>
+    <color name="light_green">#BF30FF3A</color>
+    <color name="light_dark_light_blue">#BF30FF94</color>
+    <color name="light_light_blue">#BF30FFCF</color>
+    <color name="light_dark_blue">#BF30BDFF</color>
+    <color name="light_blue">#BF3075FF</color>
+    <color name="light_dark_purpele_dark">#BF3045FF</color>
+    <color name="light_dark_purpele">#BF3033FF</color>
+    <color name="light_purpele">#BF5D30FF</color>
+    <color name="light_lighr_dark_purpele">#BF9130FF</color>
+    <color name="light_lighr_purpele">#BFC830FF</color>
+    <color name="light_ligh_red">#BFFF30CB</color>
+    <color name="light_ligh_dark_red">#BFFF306B</color>
+    <color name="light_lighr_red">#BFFF3030</color>
+    <color name="group_add_button">#3C3E3E3E</color>
+    <color name="transparent">#00FFFFFF</color>
+    <color name="gray_overlay">#45000000</color>
+    <color name="whit_yellow">#FFFD96</color>
+
+
+
+
+
+
+
+
+
+</resources>

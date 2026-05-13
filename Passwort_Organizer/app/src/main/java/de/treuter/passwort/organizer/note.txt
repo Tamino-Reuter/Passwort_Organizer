@@ -1,0 +1,281 @@
+Veraltet
+action1.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Button1 button1 = new Button1();
+                button1.onclick(button_add, action1, action2, action3, gray_overlay);
+
+
+                Handler handler = new Handler();
+                Runnable runnable = new Runnable() {
+                    @Override
+                    public void run() {
+                        try {
+                            FileOutputStream fos = openFileOutput("txt.txt", Context.MODE_PRIVATE);
+
+
+                            add_menu.opan_addmenu(gray_overlay, button_add, 1, item_list, fos, screenWidth);
+                        } catch (FileNotFoundException e) {
+                            throw new RuntimeException(e);
+                        }
+                    }
+                };
+                handler.postDelayed(runnable, 520);
+
+
+            }
+        });
+        action2.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String data = "<\n" +
+                        "id = 1;\n" +
+                        "type = 1;\n" +
+                        "Name: Steam account;\n" +
+                        "Benutzername: SDFDSFS;\n" +
+                        "Email: treuter@gmail.com;\n" +
+                        "Password: dsjfgfmfdgkbb;\n" +
+                        "Note: Steam account;\n" +
+                        "Groupp: ale,sdf,sds;\n" +
+                        ">\n" +
+                        "<\n" +
+                        "id = 2;\n" +
+                        "type = 1;\n" +
+                        "Name: Minecraft account;\n" +
+                        "Email: treuter@gmail.com;\n" +
+                        "Password: dsjfgfmfdgkbb;\n" +
+                        "Note: Steam account;\n" +
+                        ">\n" +
+                        "<\n" +
+                        "id = 3;\n" +
+                        "type = 1;\n" +
+                        "Name: Twitch account;\n" +
+                        "Benutzername: SDFDSFS;\n" +
+                        "Email: treuter@gmail.com;\n" +
+                        "Password: dsjfgfmfdgkbb;\n" +
+                        "Note: Google account;\n" +
+                        ">\n" +
+                        "<\n" +
+                        "id = 4;\n" +
+                        "type = 1;\n" +
+                        "Name: Google account;\n" +
+                        "Email: treuter@gmail.com;\n" +
+                        "Password: dsjfgfmfdgkbb;\n" +
+                        "Note: Steam account;\n" +
+                        ">\n" ;
+
+                try {
+                    FileOutputStream fos = openFileOutput("txt.txt", Context.MODE_PRIVATE);
+                    fos.write(data.getBytes());
+                    fos.close();
+                } catch (IOException e) {
+                    throw new RuntimeException(e);
+                }
+
+
+
+                createItem.lode_item_list();
+
+
+            }
+        });
+        action3.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+
+
+
+
+                StringBuilder stringBuilder = new StringBuilder();
+                try (FileInputStream fis = openFileInput("txt.txt")) {
+                    int character;
+                    while ((character = fis.read()) != -1) {
+                        stringBuilder.append((char) character);
+                    }
+                } catch (IOException e) {
+                    e.printStackTrace();  // Fehlerprotokollierung
+                }
+                action3.setText(stringBuilder.toString());
+                createItem.lode_item_list();
+            }
+        });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        public void lode_itnem_list(){
+
+
+
+
+
+
+
+                /*
+
+                LinearLayout itemLayout = new LinearLayout(context);
+                itemLayout.setOrientation(LinearLayout.VERTICAL);
+                itemLayout.setPadding(16, 16, 16, 16);
+                itemLayout.setBackgroundColor(Color.LTGRAY);
+
+                // Setze Layout-Parameter für das Item
+                LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                        ViewGroup.LayoutParams.WRAP_CONTENT
+                );
+                layoutParams.setMargins(16, 16, 16, 16);
+                itemLayout.setLayoutParams(layoutParams);
+
+                // Erstelle und füge eine TextView für den Titel hinzu
+                TextView textViewTitle = new TextView(context);
+                textViewTitle.setText(s);
+                textViewTitle.setTextSize(18);
+                textViewTitle.setTextColor(Color.BLACK);
+
+                // Erstelle und füge eine TextView für die Beschreibung hinzu
+                TextView textViewDescription = new TextView(context);
+                textViewDescription.setText("description");
+                textViewDescription.setTextSize(14);
+                textViewDescription.setTextColor(Color.DKGRAY);
+
+                // Erstelle und füge einen Button hinzu
+                Button button = new Button(context);
+                button.setText("Aktion");
+                button.setOnClickListener(v -> button.setText("Geklickt!"));
+
+                // Füge die Views zum itemLayout hinzu
+                itemLayout.addView(textViewTitle);
+                itemLayout.addView(textViewDescription);
+                itemLayout.addView(button);
+
+                item_list.addView(itemLayout);*/
+
+            }
+
+
+
+
+            public String lode_items() {
+                StringBuilder stringBuilder = new StringBuilder();
+                try (FileInputStream fis = context.openFileInput("txt.txt")) {
+                    int character;
+                    while ((character = fis.read()) != -1) {
+                        stringBuilder.append((char) character);
+                    }
+                } catch (IOException e) {
+                    e.printStackTrace();  // Fehlerprotokollierung
+                }
+                String items = stringBuilder.toString();
+                return items;
+            }
+
+
+
+
+
+            "<" +
+            "id = 1;" +
+            "Name: Steam account;" +
+            "Benutzername: SDFDSFS;" +
+            "Email: treuter@gmail.com;" +
+            "Password: dsjfgfmfdgkbb;" +
+            "Note: Steam account;" +
+            ">"
+
+
+            "<" +
+            "gruppe_aktuell = dsfdfdsf;" +
+            ">" +
+            "<" +
+            "dsfdfdsf = 1,4,6,7,8,45,787;" +
+            "typjhkhke = 9,3;" +
+            ">"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             //File data = new File(getExternalFilesDir(Environment.DIRECTORY_DOCUMENTS), "app.data");
+
+                        // t3 = password
+                        // t2 = email
+                        // t1 = Paswort und email
+
+                        // <
+                        // id = 1;
+                        // type = 1/2/3;
+                        // Content (email);
+                        // Content (password);
+                        // Content (notiz);
+                        // >
+
+                        //File config = new File(getExternalFilesDir(Environment.DIRECTORY_DOCUMENTS), "config.conf");
+
+                    /*FileOutputStream fos = null;
+                    try {
+                        fos = new FileOutputStream(data);
+                        fos.flush();
+                        fos.close();
+                        fos = new FileOutputStream(config);
+                        fos.flush();
+                        fos.close();
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }*/

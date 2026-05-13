@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Passwort Organizer</string>
+    <string name="button">Button</string>
+    <string name="action1">Account hinzufügen</string>
+    <string name="action2">Account löchen</string>
+    <string name="action3">Passwort</string>
+    <string name="replace_with_your_own_action">Replace with your own action</string>
+    <string name="r_string_replace_with_your_own_action">R.string.replace_with_your_own_action</string>
+</resources>
